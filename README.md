@@ -1,59 +1,54 @@
-# Hi there, I'm Suresh Kumar 👋
+# Hi, I'm Suresh Kumar Meghwal 👋
 
-<a href="https://linkedin.com/in/[your-linkedin-username]" target="_blank">
-  <img align="right" alt="linkedin" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://twitter.com/[your-twitter-handle]" target="_blank">
-  <img align="right" alt="twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />
-</a>
+**Web Developer · CS & Informatics Practices Educator · Makrana, Rajasthan, India**
 
-<br/>
+I build practical web systems for schools and colleges, and I teach Computer Science and Informatics Practices at **Modern Public Sr. Sec. School, Makrana**. My work sits where education meets software: examination systems, marks management, student records, and tools that remove manual paperwork for teachers and office staff.
 
-I'm a passionate and curious developer from Makrana, Rajasthan, India, with a drive to learn and build with a wide range of technologies. My goal is to become a versatile problem-solver, comfortable across the full stack and into the cloud. I thrive on turning complex challenges into simple, elegant solutions.
+🌐 Portfolio: **[skmeghwal.in](https://skmeghwal.in)** · Brand: **CSwithSuru**
 
 ---
 
-### 🚀 What I'm Learning & Building
+## What I build
 
-I believe in hands-on learning. Here's a look at my current focus across different domains:
+- **EXAM ERP for colleges** — a complete examination management system in PHP/MySQL: student registration and profiles, paper and subject management (Major/Minor under NEP), exam form submission with fee payment, form verification, roll number and admit card generation, examiner allotment with encrypted question-paper vault, SMS/OTP notifications, and role-based permissions with audit-friendly admin controls.
+- **School management tools** — marks entry and result systems, exam paper submission workflows, and admin/teacher panels designed for real school offices, not demos.
+- **Teaching resources** — notes, programs, and practical material for Class 12 Computer Science and Informatics Practices, plus small interactive simulators that make concepts visual for students.
+- **WordPress and web projects** — plugins, themes, and business websites with a focus on speed, clarity, and easy maintenance.
 
-* **🐘 PHP & MySQL:**
-    * Actively building a full-stack website for a local NGO, featuring a custom admin panel and donation gateway.
+## Featured work
 
-* **🌐 MERN Stack (MongoDB, Express.js, React, Node.js):**
-    * Diving deep into full-stack JavaScript, building interactive and responsive web applications.
+| Project | What it does |
+| --- | --- |
+| [Exam Paper Management System](https://github.com/DigiSuru/Exam-Paper-Management-System) | Helps schools manage exam paper submissions, from offline collection to a centralised online system |
+| [Class 12 Informatics Practices](https://github.com/DigiSuru/class-12-informatics-practices) | Complete study material, notes, programs, and practical resources for Class 12 IP |
+| [CS 12 Notes](https://github.com/DigiSuru/cs-12) | Notes for Class 12 Computer Science |
+| [Batch Photo Cropper Pro](https://github.com/DigiSuru/Batch-Photo-Cropper---Pro) | Browser tool to crop batches of student photos to a fixed size |
+| [Rajasthan CBT](https://github.com/DigiSuru/rajasthancbt) | Computer-based test practice interface |
+| [School Projects](https://github.com/DigiSuru/schoolprojects) | Python utilities and school-related experiments |
 
-* **🐍 Python:**
-    * Exploring its power for backend development, scripting, and its potential in data science.
+> My largest production system, a college EXAM ERP, lives in a private repository. Happy to walk through its architecture and features on request.
 
-* **☁️ AWS Cloud:**
-    * Learning the fundamentals of cloud infrastructure, focusing on core services like EC2, S3, and RDS to deploy scalable applications.
+## Tech stack
 
-* **✨ AI in Development:**
-    * Leveraging modern AI tools like GitHub Copilot and ChatGPT to accelerate my development workflow and enhance my problem-solving skills.
+| Area | Tools |
+| --- | --- |
+| **Backend** | PHP, MySQL, Node.js, Python |
+| **Frontend** | JavaScript, React, Next.js, Vue, HTML5, CSS3, Bootstrap |
+| **CMS** | WordPress (plugins & themes) |
+| **Cloud & DevOps** | AWS fundamentals, Vercel, Git, GitHub |
+| **Data & Teaching** | Python, Pandas, SQL |
+| **Developer tools** | VS Code, Postman, Chrome DevTools, AI-assisted development |
 
----
+## How I work
 
-### 🛠️ My Technology Toolbox
+- Ship complete, checked systems — not half-finished demos
+- Protect live data: backups before changes, visible errors instead of silent failures, and no change to anything already printed or issued
+- Design for the actual user: a teacher, an office clerk, or a student on a phone
 
-Here are some of the key technologies and tools I'm working with:
+## Connect
 
-| Category          | Technologies                                                                   |
-| ----------------- | ------------------------------------------------------------------------------ |
-| **Frontend** | `React` `JavaScript (ES6+)` `HTML5` `CSS3` `Bootstrap`                           |
-| **Backend** | `Node.js` `Express.js` `PHP` `Python`                                            |
-| **Databases** | `MongoDB` `MySQL`                                                                |
-| **Cloud & DevOps**| `AWS` `Git` `GitHub`                                                             |
-| **CMS** | `WordPress`                                                                    |
-| **Developer Tools** | `VS Code` `Postman` `Git` `Chrome DevTools` `GitHub Copilot`                     |
+- 🌐 Website: [skmeghwal.in](https://skmeghwal.in)
+- 📸 Instagram: [@skmeghwal.in](https://instagram.com/skmeghwal.in)
+- 💻 GitHub: [github.com/DigiSuru](https://github.com/DigiSuru)
 
----
-
-### 📫 How to Reach Me
-
-I'm always open to connecting with fellow developers, learners, and potential collaborators.
-
-* **Email:** `[suru7392@gmail.com]`
-* **LinkedIn:** `https://linkedin.com/in/[your-linkedin-username]`
-
-<br/>
+Open to building examination, result, and school/college management systems, and to collaborating on education technology.
