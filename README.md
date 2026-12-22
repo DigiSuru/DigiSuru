@@ -1,8 +1,6 @@
 <div align="center">
 
-# Suresh Kumar Meghwal
-
-### Web Developer · CS & IP Educator · Makrana, Rajasthan
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e3a8a&height=190&section=header&text=Suresh%20Kumar%20Meghwal&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20CS%20%26amp%3B%20IP%20Educator%20%C2%B7%20Makrana%2C%20Rajasthan&descAlignY=58&descSize=16" alt="Suresh Kumar Meghwal — Web Developer, CS and IP Educator, Makrana, Rajasthan" width="100%" />
 
 ### I build practical web systems for schools and colleges — and teach the students who will build the next ones.
 
@@ -127,5 +125,7 @@ My work sits where education meets software: examination systems, marks and resu
 [![Instagram](https://img.shields.io/badge/%40skmeghwal.in-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/skmeghwal.in)
 
 **CSwithSuru** · Makrana, Rajasthan
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f766e&height=100&section=footer" alt="" width="100%" />
 
 </div>
